@@ -1,17 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Document</title>
-	</head>
-	<body>
-		<p>Step 1: Open the <a href="index.html" style="color:#0892d0;text-decoration:underline;font-weight:500;">Signature Generator</a> and fill in your details.</p>
-		<p>Step 2: Update the signature preview and copy your email signature below.</p>
-		<img src="Screenshot 2025-11-22 at 12.39.36 PM.png" alt="Sample Email Signature Example" style="max-width:100%; display:block; margin: 0 auto 14px auto; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.07);" />
-		<p>Step 3: Go to your email settings (e.g., Gmail Settings &gt; See all settings).</p>
-		<p>Step 4: Scroll down to 'Signature', create a new signature.</p>
-		<p>Step 5: Paste the copied signature into the signature field and save.</p>
-	</body>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>How to set up your email signature | CureMeAbroad</title>
+	<link rel="icon" href="assets/favicon.ico">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Poppins:wght@700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+	<header class="navbar">
+		<div class="container">
+			<a href="index.html"><img src="assets/logo.webp" alt="CureMeAbroad signature generator"></a>
+			<nav aria-label="Main">
+				<a href="index.html">Generator</a>
+				<a href="help.html" aria-current="page">Setup guide</a>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container guide">
+		<h1>How to set up your email signature</h1>
+		<p class="lead">Use a computer for these steps.</p>
+
+		<section class="card">
+			<ol class="steps">
+				<li>
+					<p>Open the <a href="index.html">Signature Generator</a> and fill in your details. Choose your phone country code and office address from the dropdowns.</p>
+				</li>
+				<li>
+					<p>Check the signature preview, then select the whole signature with your mouse and copy it with Ctrl+C, or Cmd+C on a Mac. It should look like this:</p>
+					<div class="surface"><div data-example="india"></div></div>
+				</li>
+				<li>
+					<p>Go to your email settings (e.g., Gmail Settings &gt; See all settings).</p>
+				</li>
+				<li>
+					<p>Scroll down to 'Signature' and create a new signature.</p>
+				</li>
+				<li>
+					<p>Paste the copied signature into the signature field and save.</p>
+				</li>
+			</ol>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<div class="container">
+			<span>CureMeAbroad email signatures</span>
+			<a href="https://curemeabroad.com/" target="_blank" rel="noopener">Website</a>
+			<a href="https://curemeabroad.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>
+			<a href="https://curemeabroad.com/terms-of-use" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+		</div>
+	</footer>
+
+	<script src="assets/signature.js"></script>
+	<script>
+		document.querySelectorAll('[data-example]').forEach((el) => {
+			el.innerHTML = CmaSignature.buildSignature({
+				name: 'Aditya Oza',
+				designation: 'CEO & Co-Founder',
+				phone: '+91 0000000000',
+				linkedin: 'https://www.linkedin.com/in/aditya-oza',
+				address: el.dataset.example,
+			}, CmaSignature.LOCAL_BASE)
+		})
+	</script>
+</body>
 </html>

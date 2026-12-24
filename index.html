@@ -3,245 +3,92 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Email Signature - Aditya Oza</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
-	<style>
-        body {
-            font-family: 'Tahoma', Verdana, Arial, sans-serif;
-            background: #fff;
-        }
-        .form-container {
-            max-width: 400px;
-            margin: 30px auto 14px auto;
-            background: #f8f8f8;
-            padding: 26px 24px 18px 24px;
-            /* border-radius: 9px; */
-            box-shadow: 0 1px 6px rgba(0,0,0,0.06);
-        }
-        .form-container input[type="text"] {
-            width: 100%;
-            padding: 8px 10px;
-            /* border-radius: 4px; */
-            border: 1px solid #ddd;
-            margin-bottom: 13px;
-            font-size: 1.02em;
-        }
-        .form-container button[type="submit"] {
-            padding: 9px 0;
-            width: 100%;
-            background: #10b068;
-            color: #fff;
-            font-size: 1.08em;
-            /* border-radius: 4px; */
-            border: none;
-            font-weight: 600;
-            letter-spacing: .02em;
-            cursor: pointer;
-        }
-        .signature-container {
-            max-width: 800px;
-            margin: 40px auto;
-            /* border-radius: 18px; */
-            border: 2px solid #ededed;
-            overflow: hidden;
-            box-shadow: 0 2px 12px rgba(0,0,0,0.04);
-            padding: 30px 36px 24px 36px;
-            background: #fff;
-        }
-        .name-row {
-            display: flex;
-            align-items: baseline;
-            margin-top: 10px;
-            margin-bottom: 6px;
-            margin-left: 6px;
-        }
-        .name-main {
-            font-weight: 400;
-            font-size: 1.8em;
-            margin-right: 0px;
-            letter-spacing: -1px;
-            font-family: 'Poppins', Verdana, Arial, sans-serif;
-            line-height: 1;
-            margin-bottom: 0;
-        }
-        .designation {
-            font-size: 0.9em;
-            color: #222;
-            letter-spacing: 0.02em;
-            display: flex;
-            align-items: baseline;
-            line-height: 1;
-            margin-bottom: 0;
-        }
-        .banner-row {
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            margin: 0 0 0 0;
-        }
-        .banner-row img {
-            max-width: 100%;
-            width: 100%;
-            border-radius: 14px;
-            /* box-shadow: 0 2px 8px rgba(0,0,0,0.04); */
-        }
-        .bottom-info {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            /* margin-top: -4px;
-            gap: 12px; */
-        }
-        .address {
-            font-size: 0.72em;
-            color: #232323;
-            font-weight: 400;
-            line-height: 1.4;
-            width: 62%;
-            font-family: 'Roboto', Arial, sans-serif;
-            flex-shrink: 1;
-            display: flex;
-            align-items: center;
-        }
-        .links-social {
-            display: flex;
-            flex-direction: row;
-            flex-wrap: nowrap;
-            align-items: center;
-            justify-content: flex-end;
-            width: 38%;
-            gap: 14px;
-            min-width: 0;
-        }
-        .web, .phone {
-            font-size: 0.77em;
-            font-family: 'Roboto', Arial, sans-serif;
-            color: #1ca2b5;
-            text-decoration: none;
-            font-weight: 500;
-            white-space: nowrap;
-        }
-        .links-social span.pipe {
-          color: #222;
-          font-weight: 500;
-          font-size: 0.85em;
-        }
-        .links-social .icons {
-            display: flex;
-            align-items: center;
-            font-family: 'Roboto', Arial, sans-serif;
-            font-size: 0.77em;
-            gap: 7px;
-            margin-left: 4px;
-        }
-        .icons img {
-            width: 22px;
-            height: 22px;
-            vertical-align: middle;
-            border-radius: 5px;
-            background: #f8f8f8;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
-        }
-        .icons img:first-child { margin-left: 0; }
-
-        @media (max-width: 600px) {
-            .signature-container {padding: 12px;}
-            .bottom-info {flex-direction: column;}
-            .address,.links-social {width: 100%; text-align:left;align-items:flex-start;}
-            .links-social {margin-top:18px;align-items:flex-start;}
-		}
-        @media (max-width: 500px) {
-            .sig-info-table { display:block; width:100%!important; }
-            .sig-info-row { display:block; width:100%!important; white-space:nowrap; overflow-x: auto; }
-            .sig-info-address, .sig-info-contact, .sig-info-socials { display:inline-block; vertical-align: middle; white-space:nowrap; padding-bottom:3px; }
-            .sig-info-contact { width:auto!important; text-align:left!important; font-size:0.78em!important; }
-            .sig-info-contact a,
-            .sig-info-contact span, .sig-info-socials img { font-size:0.74em!important; height:16px!important; width:16px!important; }
-            .sig-info-socials img { width:16px!important; height:16px!important; }
-        }
-	</style>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+	<title>Email signature generator | CureMeAbroad</title>
+	<link rel="icon" href="assets/favicon.ico">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Poppins:wght@700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/app.css">
 </head>
 <body>
-    <div class="form-container">
-        <form id="sig-form" onsubmit="event.preventDefault(); updateSignature();">
-            <div style="font-size:1.2em;font-weight:700;margin-bottom:11px;">Signature Details</div>
-            <input type="text" id="form-fullname" placeholder="Full Name" value="Aditya Oza" />
-            <input type="text" id="form-designation" placeholder="Designation" value="CEO & Co-Founder" />
-            <input type="text" id="form-linkedin" placeholder="LinkedIn Profile URL" value="https://www.linkedin.com/in/aditya-oza" />
-            <button type="submit">Update Signature</button>
-		</form>
-        <a href="./help.html" style="margin-top: 18px; display: block; text-align: center; color: #0892d0; font-size: .98em; font-weight: 500; text-decoration: underline;">Don't know how to set an email signature?</a>
-	</div>
+	<header class="navbar">
+		<div class="container">
+			<a href="index.html"><img src="assets/logo.webp" alt="CureMeAbroad signature generator"></a>
+			<nav aria-label="Main">
+				<a href="index.html" aria-current="page">Generator</a>
+				<a href="help.html">Setup guide</a>
+			</nav>
+		</div>
+	</header>
 
-    <div class="signature-container" id="signature-preview" style="padding:0;background:#fff;border:none;box-shadow:none;width:auto;max-width:none;margin:24px auto 0 auto;">
-        <table cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:760px;font-family:Verdana,Arial,sans-serif;background:#fff;overflow:hidden;">
-          <tr>
-            <td style="padding:0;vertical-align:top;text-align:left;line-height:1;margin:0;">
-              <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:8px;table-layout:fixed;"><tr>
-                <td style="vertical-align:bottom;text-align:left;padding:0 0 0 12px;width:60%;">
-                  <span id="sig-name" style="display:block;font-family:'Poppins',Verdana,Arial,sans-serif;font-size:1.8em;font-weight:600;color:#111;letter-spacing:-1px;line-height:1;">Aditya Oza</span>
-                  <span id="sig-designation" style="display:block;font-size:0.8em;color:#222;font-family:Verdana, Arial, sans-serif;line-height:1.1;margin-top:2px;">CEO &amp; Co-Founder
-                    <a id="sig-linkedin-link" href="https://www.linkedin.com/in/aditya-oza" target="_blank" style="text-decoration:none;vertical-align:text-bottom;margin-left:6px;"><img src="https://luxora-cms.s3.ap-south-1.amazonaws.com/luxora-media/linked.png" alt="LinkedIn" style="width:16px;height:16px;vertical-align:middle;margin:0;padding:0;border:none;display:inline-block;"></a>
-                  </span>
-                </td>
-                <td style="vertical-align:bottom;text-align:right;padding:0 12px 0 0;width:40%;">
-                  <span style="display:inline-block;vertical-align:bottom;">
-                    <a id="icon-linkedin" href="https://www.linkedin.com/company/curemeabroad" target="_blank" style="display:inline-block;margin-left:0;"><img src="https://luxora-cms.s3.ap-south-1.amazonaws.com/luxora-media/linked.png" alt="LinkedIn" style="width:20px;height:20px;border-radius:4px;background:#f8f8f8;vertical-align:middle;margin:0 0 0 0;"></a>
-                    <a href="https://www.instagram.com/luxoraexperiences/" target="_blank" style="display:inline-block;margin-left:8px;"><img src="https://luxora-cms.s3.ap-south-1.amazonaws.com/luxora-media/insta.png" alt="Instagram" style="width:20px;height:20px;border-radius:4px;background:#f8f8f8;vertical-align:middle;margin:0;"></a>
-                    <a href="https://www.facebook.com/luxoraexperiences" target="_blank" style="display:inline-block;margin-left:8px;"><img src="https://luxora-cms.s3.ap-south-1.amazonaws.com/luxora-media/fb.png" alt="Facebook" style="width:20px;height:20px;border-radius:4px;background:#f8f8f8;vertical-align:middle;margin:0;"></a>
-                  </span>
-                </td>
-              </tr></table>
-              <style>@media (max-width:600px){
-                #email-top-table tr,
-                #email-top-table td { display:block !important; width:100% !important; text-align:center!important; padding-left:0!important; padding-right:0!important;}
-                #email-top-table .email-left-content { text-align:center!important; padding-bottom:7px!important;}
-                #email-top-table .email-right-content { margin:0 auto!important; text-align:center!important;}
-              }</style>
-              <a href="https://curemeabroad.com/" target="_blank">
-                <img src="https://luxora-website.s3.ap-south-1.amazonaws.com/media/banner.png" alt="Luxora & CureMeAbroad Banner" style="width:100%;max-width:100%;display:block;margin:0;padding:0;border:none;vertical-align:bottom;object-fit:cover;">
-              </a>
-              <!-- Address and links/contact row removed! -->
-            </td>
-          </tr>
-        </table>
-    </div>
-	<script>
-    function updateSignature() {
-        const fullName = $('#form-fullname').val() || 'Aditya Oza';
-        const designation = $('#form-designation').val() || 'CEO & Co-Founder';
-        const linkedinUrl = $('#form-linkedin').val() || 'https://www.linkedin.com/in/aditya-oza';
+	<main class="container">
+		<h1>Email signature generator</h1>
+		<p class="lead">Fill in your details, then select the signature in the preview and copy it.</p>
 
-        $('#sig-name').text(fullName);
-        // Update just the text before the left LinkedIn anchor in the designation element
-        const leftDesigElem = document.getElementById('sig-designation');
-        if (leftDesigElem && leftDesigElem.childNodes.length > 0) {
-            for (let i = 0; i < leftDesigElem.childNodes.length; i++) {
-                if (leftDesigElem.childNodes[i].nodeType === 3) { // text node
-                    leftDesigElem.childNodes[i].textContent = designation + ' ';
-                    break;
-                }
-            }
-        }
-        $('#sig-linkedin-link').attr('href', linkedinUrl);
-        // Company LinkedIn icon should remain unchanged - only personal LinkedIn updates
-    }
-    // Live update on input as well:
-    $('#form-fullname, #form-designation, #form-linkedin').on('input', updateSignature);
+		<div class="alert" id="hosting-alert" role="alert" hidden>
+			<strong>Don't copy the signature yet. Some of its images aren't available online.</strong>
+			<p>Missing: <span id="missing-images"></span></p>
+		</div>
 
-    // Banner click: left half opens luxora, right half curemeabroad
-    $('#split-banner').on('click', function(e){
-        var banner = $(this);
-        var offset = banner.offset();
-        var x = e.pageX - offset.left;
-        var width = banner.width();
-        if(x < width / 2){
-            window.open('https://luxoraexperiences.com/', '_blank');
-        } else {
-            window.open('https://curemeabroad.com/', '_blank');
-        }
-    });
-	</script>
+		<div class="layout">
+			<section class="card">
+				<h2>Your details</h2>
+				<p class="card-description">The preview updates as you type.</p>
+				<form id="sig-form" novalidate>
+					<div class="field">
+						<label for="form-fullname">Full name</label>
+						<input class="control" type="text" id="form-fullname" placeholder="Aditya Oza" autocomplete="name" aria-describedby="form-fullname-error">
+						<p class="error" id="form-fullname-error"></p>
+					</div>
+					<div class="field">
+						<label for="form-designation">Designation</label>
+						<input class="control" type="text" id="form-designation" placeholder="CEO &amp; Co-Founder" autocomplete="organization-title" aria-describedby="form-designation-error">
+						<p class="error" id="form-designation-error"></p>
+					</div>
+					<div class="field">
+						<label for="form-phone">Phone <span class="optional">(optional)</span></label>
+						<div class="phone-group">
+							<div class="country-select">
+								<span id="country-code" aria-hidden="true"></span>
+								<select id="form-country" aria-label="Phone country code"></select>
+							</div>
+							<input class="control" type="tel" id="form-phone" placeholder="98765 43210" autocomplete="tel-national" aria-describedby="form-phone-error">
+						</div>
+						<p class="error" id="form-phone-error"></p>
+					</div>
+					<div class="field">
+						<label for="form-linkedin">LinkedIn profile <span class="optional">(optional)</span></label>
+						<input class="control" type="url" id="form-linkedin" placeholder="https://www.linkedin.com/in/your-profile" autocomplete="url" aria-describedby="form-linkedin-error">
+						<p class="error" id="form-linkedin-error"></p>
+					</div>
+					<div class="field">
+						<label for="form-address">Office address</label>
+						<select class="control" id="form-address">
+							<option value="india">India (Pune)</option>
+							<option value="usa">USA (Dover, Delaware)</option>
+						</select>
+					</div>
+				</form>
+			</section>
+
+			<section class="card">
+				<h2>Preview</h2>
+				<p class="card-description">Fonts may look slightly different in email apps.</p>
+				<div class="surface"><div id="signature-preview"></div></div>
+				<p class="note">Not sure what to do next? <a href="help.html">See how to add it to your email</a>.</p>
+			</section>
+		</div>
+	</main>
+
+	<footer class="footer">
+		<div class="container">
+			<span>CureMeAbroad email signatures</span>
+			<a href="https://curemeabroad.com/" target="_blank" rel="noopener">Website</a>
+			<a href="https://curemeabroad.com/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a>
+			<a href="https://curemeabroad.com/terms-of-use" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+		</div>
+	</footer>
+
+	<script src="assets/signature.js"></script>
+	<script src="assets/countries.js"></script>
+	<script src="assets/generator.js"></script>
 </body>
 </html>
